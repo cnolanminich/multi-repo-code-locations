@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: dagster-analytics
+Version: 0.1.0
+Summary: Analytics Team Dagster Code Location
+Requires-Dist: dagster
+Requires-Dist: dagster-webserver
+Requires-Dist: dagster-cloud
+Requires-Dist: pandas
+Requires-Dist: requests
